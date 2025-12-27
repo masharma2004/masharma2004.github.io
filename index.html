@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mayank Sharma - Backend Developer specializing in microservices, distributed systems, and cloud-native applications">
+    <meta name="keywords" content="Backend Developer, Node.js, Microservices, Cloud, DevOps">
+    <meta name="author" content="Mayank Sharma">
+    <title>Mayank Sharma | Backend Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-gradient"></div>
+    <div class="bg-grid"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-text">MS</span>
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting">Hi there, I'm</p>
+                <h1 class="hero-name">Mayank Sharma</h1>
+                <div class="hero-title">
+                    <span>I'm a </span>
+                    <span class="typing-text" id="typing-text"></span>
+                    <span class="cursor">|</span>
+                </div>
+                <p class="hero-description">
+                    Backend-focused engineer with strong fundamentals in data structures, 
+                    algorithms, and experience building scalable microservices, distributed 
+                    systems, and cloud-native applications.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                    <a href="#projects" class="btn btn-secondary">View Projects</a>
+                </div>
+                <div class="hero-social">
+                    <a href="https://github.com/masharma2004" target="_blank" rel="noopener" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/masharma2004" target="_blank" rel="noopener" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="mailto:masharma2004@gmail.com" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="code-window">
+                    <div class="window-header">
+                        <div class="window-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <span class="window-title">mayank.js</span>
+                    </div>
+                    <div class="window-content">
+                        <pre><code><span class="keyword">const</span> <span class="variable">developer</span> = {
+  <span class="property">name</span>: <span class="string">"Mayank Sharma"</span>,
+  <span class="property">role</span>: <span class="string">"Backend Developer"</span>,
+  <span class="property">skills</span>: [<span class="string">"Node.js"</span>, <span class="string">"Kafka"</span>, <span class="string">"Docker"</span>],
+  <span class="property">passion</span>: <span class="string">"Building scalable systems"</span>,
+  <span class="method">code</span>: () => <span class="string">"☕ + 💻 = 🚀"</span>
+};</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">01.</span>
+                About Me
+            </h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I'm a passionate <strong>Backend Developer</strong> currently pursuing B.Tech in 
+                        Computer Science at <strong>DCRUST, Sonipat</strong>. I specialize in building 
+                        robust, scalable backend systems using modern technologies.
+                    </p>
+                    <p>
+                        My journey in tech started with solving algorithmic problems on platforms like 
+                        <strong>LeetCode</strong> (300+ problems) and <strong>CodeChef</strong> (3-star coder). 
+                        This strong foundation in DSA helps me write efficient and optimized code.
+                    </p>
+                    <p>
+                        I love working with <strong>microservices architecture</strong>, implementing 
+                        <strong>event-driven systems</strong> with Kafka, and deploying applications 
+                        using <strong>Docker</strong> and <strong>Kubernetes</strong>.
+                    </p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-code"></i></div>
+                        <div class="stat-number">300+</div>
+                        <div class="stat-label">Problems Solved</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-project-diagram"></i></div>
+                        <div class="stat-number">3+</div>
+                        <div class="stat-label">Projects Built</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-project-diagram"></i></div>
+                        <div class="stat-number">2</div>
+                        <div class="stat-label">Extensions Built with frequent users</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-star"></i></div>
+                        <div class="stat-number">1765</div>
+                        <div class="stat-label">LeetCode Rating</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-trophy"></i></div>
+                        <div class="stat-number">3★</div>
+                        <div class="stat-label">CodeChef</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">02.</span>
+                Skills & Technologies
+            </h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-code"></i>
+                        <h3>Languages</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Golang</span>
+                        <span class="skill-tag">SQL</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-server"></i>
+                        <h3>Backend</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Express</span>
+                        <span class="skill-tag">NestJS</span>
+                        <span class="skill-tag">Fastify</span>
+                        <span class="skill-tag">REST APIs</span>
+                        <span class="skill-tag">Nginx</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-database"></i>
+                        <h3>Databases</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">PostgreSQL</span>
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">Redis</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-stream"></i>
+                        <h3>Messaging & Cache</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Kafka</span>
+                        <span class="skill-tag">RabbitMQ</span>
+                        <span class="skill-tag">Redis</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-cloud"></i>
+                        <h3>Cloud & DevOps</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">Kubernetes</span>
+                        <span class="skill-tag">AWS</span>
+                        <span class="skill-tag">Azure</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-tools"></i>
+                        <h3>Tools</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">GitHub Actions</span>
+                        <span class="skill-tag">Postman</span>
+                        <span class="skill-tag">Prometheus</span>
+                        <span class="skill-tag">Grafana</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">03.</span>
+                Featured Projects
+            </h2>
+            <div class="projects-grid">
+                <article class="project-card featured">
+                    <a href="https://github.com/masharma2004/semantic-engine" target="_blank" rel="noopener" class="project-image">
+                        <div class="project-overlay">
+                            <i class="fab fa-github"></i>
+                            <span>View on GitHub</span>
+                        </div>
+                        <div class="project-placeholder">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                    </a>
+                    <div class="project-info">
+                        <span class="project-label">Featured Project</span>
+                        <h3 class="project-title">Semantic Ops Engine</h3>
+                        <p class="project-description">
+                            Built scalable microservices for semantic data ingestion and query processing. 
+                            Implemented event-driven workflows with Kafka and deployed 6+ independent 
+                            services on Docker with production observability.
+                        </p>
+                        <ul class="project-tech">
+                            <li>Fastify</li>
+                            <li>Kafka</li>
+                            <li>Docker</li>
+                            <li>Prometheus</li>
+                            <li>Grafana</li>
+                            <li>ELK</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <a href="https://github.com/masharma2004/formx" target="_blank" rel="noopener" class="project-image">
+                        <div class="project-overlay">
+                            <i class="fab fa-github"></i>
+                            <span>View on GitHub</span>
+                        </div>
+                        <div class="project-placeholder">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                    </a>
+                    <div class="project-info">
+                        <span class="project-label">Backend Project</span>
+                        <h3 class="project-title">FormX</h3>
+                        <p class="project-description">
+                            Normalized form data across 10+ dynamic field types. Built a sandboxed 
+                            scripting engine for custom validation. Improved API response time by 
+                            ~25% using Redis-based caching.
+                        </p>
+                        <ul class="project-tech">
+                            <li>NestJS</li>
+                            <li>NocoDB</li>
+                            <li>Redis</li>
+                            <li>Zustand</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <a href="https://github.com/masharma2004/labbooker" target="_blank" rel="noopener" class="project-image">
+                        <div class="project-overlay">
+                            <i class="fab fa-github"></i>
+                            <span>View on GitHub</span>
+                        </div>
+                        <div class="project-placeholder">
+                            <i class="fas fa-calendar-check"></i>
+                        </div>
+                    </a>
+                    <div class="project-info">
+                        <span class="project-label">Full Stack</span>
+                        <h3 class="project-title">LabBooker</h3>
+                        <p class="project-description">
+                            Built REST APIs supporting 3+ user roles and multiple booking scenarios. 
+                            Secured 10+ API endpoints using JWT-based authentication and role-based 
+                            access control.
+                        </p>
+                        <ul class="project-tech">
+                            <li>Node.js</li>
+                            <li>Express</li>
+                            <li>React</li>
+                            <li>MongoDB</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section education">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">04.</span>
+                Education
+            </h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Deenbandhu Chhotu Ram University of Science and Technology</h3>
+                            <span class="timeline-date">Nov 2022 – Jun 2026</span>
+                        </div>
+                        <p class="timeline-degree">Bachelor of Technology in Computer Science and Engineering</p>
+                        <p class="timeline-location"><i class="fas fa-map-marker-alt"></i> Sonipat, Haryana</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Holy Child Public School</h3>
+                            <span class="timeline-date">Apr 2021 – Jun 2022</span>
+                        </div>
+                        <p class="timeline-degree">Class XII (Non-Medical), CBSE</p>
+                        <p class="timeline-location"><i class="fas fa-map-marker-alt"></i> Rewari, Haryana</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">05.</span>
+                Get In Touch
+            </h2>
+            <div class="contact-content">
+                <div class="contact-text">
+                    <p>
+                        I'm currently looking for new opportunities as a Backend Developer. 
+                        Whether you have a question, a project idea, or just want to say hi, 
+                        I'll try my best to get back to you!
+                    </p>
+                </div>
+                <div class="contact-cards">
+                    <a href="mailto:masharma2004@gmail.com" class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <h3>Email</h3>
+                        <p>masharma2004@gmail.com</p>
+                    </a>
+                    <a href="https://linkedin.com/in/masharma2004" target="_blank" rel="noopener" class="contact-card">
+                        <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+                        <h3>LinkedIn</h3>
+                        <p>linkedin.com/in/masharma2004</p>
+                    </a>
+                    <a href="https://github.com/masharma2004" target="_blank" rel="noopener" class="contact-card">
+                        <div class="contact-icon"><i class="fab fa-github"></i></div>
+                        <h3>GitHub</h3>
+                        <p>github.com/masharma2004</p>
+                    </a>
+                    <a href="tel:+917497826676" class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                        <h3>Phone</h3>
+                        <p>+91 7497826676</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Designed & Built by <strong>Mayank Sharma</strong></p>
+            <p class="footer-year">© 2025</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
